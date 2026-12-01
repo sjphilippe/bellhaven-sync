@@ -1,0 +1,5 @@
+# Alternative to GitHub Actions: run on the same box that hosts the review app (shared state file).
+# Install with:  crontab crontab.txt
+# 06:17 local time every day. flock stops overlapping runs. Proposes only; never writes to the CRM.
+BELLHAVEN_TOKEN=put-token-here
+17 6 * * * cd /opt/bellhaven-sync && /usr/bin/flock -n /tmp/bellhaven-sync.lock /usr/bin/python3 bellhaven.py run >> logs/sync.log 2>&1
