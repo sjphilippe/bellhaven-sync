@@ -9,7 +9,6 @@ A daily pipeline that keeps Bellhaven Senior Living's facility accounts in the C
 
 It uses only the Python standard library (Python 3.8+), so there is nothing to `pip install`.
 
-See **[WRITEUP.md](WRITEUP.md)** for the matching rules and the reasoning behind each decision.
 
 ## Run it
 
